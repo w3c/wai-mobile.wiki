@@ -13,7 +13,8 @@ Detail WCAG 2.0 applicability to mobile technology. Promote current WAI work on 
 
 ## Objectives
 
-* People understand that most mobile accessibility issues are already covered in WCAG 2.0. Some are covered in UAAG 2.0._
+* Provide a starting point for learning about mobile accessibility. 
+* People understand that most mobile accessibility issues are already covered in WCAG 2.0. Some are covered in UAAG 2.0.
 * People know that WAI is working on additional guidance on mobile accessibility, including updates to WCAG -- but *not* separate mobile accessibility guidelines.
 * People can get to the Mobile Accessibility Task Force info.
 
