@@ -1,8 +1,7 @@
+Mobile Accessbillity Page [https://www.w3.org/WAI/mobile/Overview](https://www.w3.org/WAI/mobile/Overview)
 
 ## Purpose
-Detail WCAG 2.0 applicability to mobile technology. Promote current WAI work on mobile a11y. Share existing resources.
-
-
+Detail WCAG 2.0 applicability to mobile technology. Promote current WAI work on mobile accessibility. Share existing resources.
 
 ## Audience
 * Accessibility specialists
@@ -24,8 +23,10 @@ _User Tasks_
 * We're [updating our website | developing a mobile app] and want to know what we need to do to make it accessible?
 
 ## EOWG Needs and Next Steps
-* Draft new structure and presentation of existing content.
+* Review mobile sub-pages for content that is still needed and integrate into overview page.
+* Draft new structure and presentation of page.
 * Update existing content as needed.
 * Identify new content needs. 
 * Create/procure graphics and illustrations when available.
+
 
