@@ -17,10 +17,10 @@ Detail WCAG 2.0 applicability to mobile technology. Promote current WAI work on 
 * People know that WAI is working on additional guidance on mobile accessibility, including updates to WCAG -- but *not* separate mobile accessibility guidelines.
 * People can get to the Mobile Accessibility Task Force info.
 
-__User Tasks
-* Provide a starting point for those seeking info on mobile accessibility.
+_User Tasks_
+* I'm just starting and need info on mobile accessibility?
 * Does WAI have mobile accessibility guidelines?
-* We're [updating our website | developing a mobile app] and want to know what we need to do to make it accessible.
+* We're [updating our website | developing a mobile app] and want to know what we need to do to make it accessible?
 * ADD MORE USER TASKS
 
 
