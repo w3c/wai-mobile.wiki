@@ -25,6 +25,7 @@ _User Tasks_
 ## EOWG Needs and Next Steps
 * Review mobile sub-pages for content that is still needed and integrate into overview page.
 * Draft new structure and presentation of page.
+* Ask WAI-IG+ for input on retiring sub-pages.
 * Update existing content as needed.
 * Identify new content needs. 
 * Create/procure graphics and illustrations when available.
