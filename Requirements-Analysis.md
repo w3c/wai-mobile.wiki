@@ -22,8 +22,6 @@ _User Tasks_
 * I'm just starting and need info on mobile accessibility?
 * Does WAI have mobile accessibility guidelines?
 * We're [updating our website | developing a mobile app] and want to know what we need to do to make it accessible?
-* ADD MORE USER TASKS
-
 
 ## EOWG Needs and Next Steps
 * Draft new structure and presentation of existing content.
