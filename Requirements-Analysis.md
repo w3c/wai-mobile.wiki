@@ -24,8 +24,9 @@ _User Tasks_
 * ADD MORE USER TASKS
 
 
-## Resource and Task Analysis
+## EOWG Needs and Next Steps
 * Draft new structure and presentation of existing content.
-* Update and add content where necessary.
-* Create/procure graphics and illustrations.
+* Update existing content as needed.
+* Identify new content needs. 
+* Create/procure graphics and illustrations when available.
 
