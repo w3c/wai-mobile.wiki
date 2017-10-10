@@ -2,14 +2,17 @@ Mobile Accessibility at W3C [https://www.w3.org/WAI/mobile/](https://www.w3.org/
 
 ## Purpose
 * Provide a landing page for people who search for "mobile accessibility".
+
 Answer the questions:
 * Does W3C have mobile accessibility standards?
 * What is W3C doing related to mobile accessibility?
 * Where can I learn more about mobile accessibility?
+
 And:
 * Explain that WAI's existing standards (especially WCAG & UAAG) apply to mobile technology.
 * Promote WAI work related to mobile accessibility.
 * Guide people to W3C resources related to mobile accessibility.
+
 (And also explain that it's more than 'mobile'.)
 
 ## Objectives
