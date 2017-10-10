@@ -33,6 +33,8 @@ _User Tasks_
 * I'm just starting and need info on mobile accessibility.
 * We're writing policies and looking to see if WAI has mobile accessibility standards/guidelines.
 * We're [updating our website | developing a mobile app] and want to know what we need to do to make it accessible.
+In addition to those listed here: https://github.com/w3c/wai-eo-mobile/wiki/Requirements-Analysis
+* I'm trying to convince my organization to take accessibility seriously, and I want to show them that when we focus on mobile, accessibility fits nicely and is not that much more work. e.g., [this case](https://www.w3.org/community/wai-engage/wiki/Social_Networking_Application_Business_Case)
 
 
 (fyi, items from previous "EOWG Needs and Next Steps" section that was here previously have been moved to GitHub issues.)
